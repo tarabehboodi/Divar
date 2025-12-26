@@ -1,0 +1,76 @@
+.item-page-wrapper {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  font-family: 'Tahoma', sans-serif;
+}
+
+.item-img-container {
+  flex: 1 1 400px;
+  min-width: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow: hidden;
+}
+
+.item-img-container img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.item-info {
+  flex: 1 1 400px;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.item-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #222;
+}
+
+.item-price {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ff5a5f;
+}
+
+.item-meta {
+  font-size: 14px;
+  color: #888;
+  display: flex;
+  gap: 10px;
+}
+
+.item-description {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* واکنش‌گرا برای موبایل */
+@media (max-width: 768px) {
+  .item-page-wrapper {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .item-img-container,
+  .item-info {
+    flex: 1 1 100%;
+    min-width: auto;
+  }
+}

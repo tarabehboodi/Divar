@@ -1,0 +1,24 @@
+.container {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;          /* فاصله بین سایدبار و کارت‌ها */
+  padding: 20px;
+  min-height: 100vh;
+  background-color: #f8f8f8;
+  direction: rtl;      /* راست‌چین فارسی */
+}
+
+/* سایدبار */
+.sidebar {
+  width: 250px;
+  flex-shrink: 0;      /* جلوگیری از کوچک شدن سایدبار */
+}
+
+/* کارت‌ها */
+.cards-wrapper {
+  flex: 1;             /* کارت‌ها فضای باقی مانده را می‌گیرن */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 16px;
+}

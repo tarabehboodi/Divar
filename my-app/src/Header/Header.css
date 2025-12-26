@@ -1,0 +1,79 @@
+/* Header.css */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+  padding: 10px 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  font-family: 'IRANSans', sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  direction: rtl; 
+}
+
+.logo img {
+  height: 40px;
+}
+
+/* دکمه‌ها عمومی */
+.location-btn, .categories-btn, .right-buttons button {
+  background-color: transparent;
+  border: none;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.location-btn:hover, .categories-btn:hover, .right-buttons button:hover {
+  background-color: #f5f5f5;
+}
+
+/* جستجو */
+.search-input {
+  flex: 1;
+  margin: 0 20px;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  text-align: right; /* راست‌چین کردن متن داخل input */
+}
+
+/* دکمه‌های سمت راست */
+.right-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  /* ترتیب JSX حفظ می‌شود، ثبت آگهی آخر */
+}
+
+/* دکمه ثبت آگهی */
+.post-btn {
+  background-color: #802917 !important; 
+  color: #fff !important;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 10px 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  transition: background 0.2s, transform 0.1s;
+}
+
+.post-btn:hover {
+  background-color: #5c1f16 !important; 
+  transform: translateY(-1px);
+}
+
+/* ریسپانسیو */
+@media (max-width: 1024px) {
+  .search-input {
+    display: none;
+  }
+}
